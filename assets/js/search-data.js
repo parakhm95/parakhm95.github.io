@@ -155,7 +155,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%70%61%72%61%6B%68%6D%39%35@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+          window.open("mailto:%67%75%70%74%61%70%61%72@%70%72%6F%74%6F%6E.%6D%65", "_blank");
         },
       },{
         id: 'social-github',
@@ -191,13 +191,6 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://scholar.google.com/citations?user=q9pELtoAAAAJ", "_blank");
-        },
-      },{
-        id: 'social-x',
-        title: 'X',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://twitter.com/parakhm95", "_blank");
         },
       },{
         id: 'social-youtube',
